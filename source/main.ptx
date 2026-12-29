@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Mathematische Annalen, Leipzig, B. G. Teubner, 1907. -->
+<!-- Catalog record: books/mathematische-annalen-1907-v64.yml.  Scan: internet-archive sim_mathematische-annalen_1907_64. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-mathematische-annalen-1907-v64">
+        <title>Mathematische Annalen</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Inhalt des vierundsechzigsten Bandes, printed pages III-IV -->
+            <xi:include href="entries/inhalt.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Grundlagen für eine Theorie des Jacobischen Kettenbruchalgorithmus, printed pages 1-76 -->
+        <xi:include href="entries/perron-1907.ptx"/>
+        <!-- Original: Some theorems concerning infinite series, printed pages 77-94 -->
+        <xi:include href="entries/hardy-1907.ptx"/>
+        <!-- Original: Über den Variabilitätsbereich der Koeffizienten von Potenzreihen, die gegebene Werte nicht annehmen, printed pages 95-115 -->
+        <xi:include href="entries/caratheodory-1907.ptx"/>
+        <!-- Original: Über polynomische Entwicklungen II, printed pages 116-135 -->
+        <xi:include href="entries/faber-1907.ptx"/>
+        <!-- Original: Über eine Klasse von nichtanalytischen Flächen konstanter positiver Gaußscher Krümmung, printed pages 136-141 -->
+        <xi:include href="entries/prasad-1907.ptx"/>
+        <!-- Original: Über die Anziehung eines homogenen Ellipsoids, printed pages 142-149 -->
+        <xi:include href="entries/muller-1907.ptx"/>
+        <!-- Original: A Note on the Problem of Three Bodies, printed pages 150-155 -->
+        <xi:include href="entries/whittemore-1907.ptx"/>
+        <!-- Original: Bemerkungen zur Note des Herrn Philip E. B. Jourdain über das Prinzip der kleinsten Aktion, printed pages 156-159 -->
+        <xi:include href="entries/rethy-1907.ptx"/>
+        <!-- Original: Preisaufgabe der Fürstlich Jablonowskischen Gesellschaft für das Jahr 1910, printed pages 160 -->
+        <xi:include href="entries/preisaufgabe-1907.ptx"/>
+        <!-- Original: Zur Theorie der linearen und nicht linearen Integralgleichungen. Zweite Abhandlung: Auflösung der allgemeinen linearen Integralgleichung, printed pages 161-174 -->
+        <xi:include href="entries/schmidt-1907.ptx"/>
+        <!-- Original: Bemerkungen zur Theorie der linearen Differentialgleichungen zweiter Ordnung, printed pages 175-196 -->
+        <xi:include href="entries/klein-1907.ptx"/>
+        <!-- Original: Über die Kongruenzaxiome der Geometrie, printed pages 197-206 -->
+        <xi:include href="entries/meyer-1907.ptx"/>
+        <!-- Original: Flächeninhalts- und Volumengleichheit vom projektiven Standpunkte, printed pages 207-230 -->
+        <xi:include href="entries/meyer-1907-2.ptx"/>
+        <!-- Original: Die Definition des Mengenbegriffs, printed pages 231-238 -->
+        <xi:include href="entries/mollerup-1907.ptx"/>
+        <!-- Original: Über einen Satz von Routh und ein damit zusammenhängendes Problem der Variationsrechnung, printed pages 239-247 -->
+        <xi:include href="entries/frank-1907.ptx"/>
+        <!-- Original: Zur Theorie der Matrices, printed pages 248-263 -->
+        <xi:include href="entries/perron-1907-2.ptx"/>
+        <!-- Original: Über die Gruppen linearer homogener Substitutionen vom Typus einer endlichen Gruppe, printed pages 264-272 -->
+        <xi:include href="entries/loewy-1907.ptx"/>
+        <!-- Original: Über die Fouriersche Reihe, printed pages 273-288 -->
+        <xi:include href="entries/fejer-1907.ptx"/>
+        <!-- Original: Über algebraische Raumkurven, printed pages 289-324 -->
+        <xi:include href="entries/brill-1907.ptx"/>
+        <!-- Original: Ganzzahlige Gleichungen ohne Affekt, printed pages 325-327 -->
+        <xi:include href="entries/bauer-1907.ptx"/>
+        <!-- Original: Die Differentialgleichungen der Invarianten und Semiinvarianten einer binären (ternären) Form, printed pages 328-343 -->
+        <xi:include href="entries/junker-1907.ptx"/>
+        <!-- Original: The groups which contain less than six cyclic subgroups of the same order, printed pages 344-356 -->
+        <xi:include href="entries/miller-1907.ptx"/>
+        <!-- Original: Criteria for the irreducibility of groups of linear homogeneous transformations, printed pages 357-369 -->
+        <xi:include href="entries/taber-1907.ptx"/>
+        <!-- Original: Die Lagrangesche Multiplikatorenregel in der Variationsrechnung für den Fall von gemischten Bedingungen und die zugehörigen Grenzgleichungen bei variabeln Endpunkten, printed pages 370-387 -->
+        <xi:include href="entries/bolza-1907.ptx"/>
+        <!-- Original: Berichtigung zu meinem Aufsatz: „O. Bolza, Ein Satz über eindeutige Abbildung und seine Anwendung in der Variationsrechnung“, Bd. 63, Seite 246 ff., printed pages 387 -->
+        <xi:include href="entries/bolza-1907-2.ptx"/>
+        <!-- Original: Die Theorie der Integralgleichungen in Anwendung auf einige Reihenentwicklungen, printed pages 388-416 -->
+        <xi:include href="entries/myller-lebedeff-1907.ptx"/>
+        <!-- Original: Über das Gaußsche Fehlergesetz, printed pages 417-448 -->
+        <xi:include href="entries/bernstein-1907.ptx"/>
+        <!-- Original: Neue Begründung der ebenen Geometrie, printed pages 449-474 -->
+        <xi:include href="entries/hjelmslev-1907.ptx"/>
+        <!-- Original: Vertauschbarkeit transfiniter Ordnungszahlen, printed pages 475-488 -->
+        <xi:include href="entries/jacobsthal-1907.ptx"/>
+        <!-- Original: Über das Möbiussche Netz, printed pages 489-494 -->
+        <xi:include href="entries/busche-1907.ptx"/>
+        <!-- Original: Über Kurven 12. und 10. Ordnung, die in der Enveloppentheorie auftreten, printed pages 495-511 -->
+        <xi:include href="entries/losehand-1907.ptx"/>
+        <!-- Original: Sopra certi inviluppi di cerchi, printed pages 512-516 -->
+        <xi:include href="entries/loria-1907.ptx"/>
+        <!-- Original: Über die Nullstellen der hypergeometrischen Funktion, printed pages 517-560 -->
+        <xi:include href="entries/hurwitz-1907.ptx"/>
+        <!-- Original: Über die Darstellung ganzer Zahlen als Summen von sechsten Potenzen ganzer Zahlen, printed pages 561-566 -->
+        <xi:include href="entries/fleck-1907.ptx"/>
+        <!-- Original: Über die Darstellung gewisser ganzer rationalzahliger definiter Funktionen als Summen von vierten resp. sechsten Potenzen ganzer rationalzahliger Funktionen, printed pages 567-572 -->
+        <xi:include href="entries/fleck-1907-2.ptx"/>
+        <!-- Original: Über die außerwesentlichen Diskriminantenteiler einer Gattung, printed pages 573-576 -->
+        <xi:include href="entries/bauer-1907-2.ptx"/>
+
+    </book>
+</pretext>
