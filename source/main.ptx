@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Transcribed from: Mathematische Annalen, Leipzig, B. G. Teubner, 1907. -->
+<!-- Transcribed from: Mathematische Annalen, Volume 64, Leipzig, B. G. Teubner, 1907. -->
 <!-- Catalog record: books/mathematische-annalen-1907-v64.yml.  Scan: internet-archive sim_mathematische-annalen_1907_64. -->
 <!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
 <pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -12,7 +12,7 @@
     </docinfo>
 
     <book xml:id="book-mathematische-annalen-1907-v64">
-        <title>Mathematische Annalen</title>
+        <title>Mathematische Annalen, Volume 64</title>
 
         <frontmatter>
             <!-- The authors and the colophon's text, kept up to date by the catalog. -->
